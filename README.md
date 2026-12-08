@@ -54,6 +54,7 @@
 | [书灵.skill](https://github.com/AnonymousLeeJJ/shuling-skill) | 原创 Skill | 把书、课程和资料蒸馏成 AI 顾问 | 本站原创 |
 
 完整列表见 [在线导航](https://anonymousleejj.github.io/awesome-agent-skills-zh/) 或 [`skills.json`](skills.json)。
+| [IMBA Wallet Agent Skill](https://github.com/IMBAwallet/agent-mcp/blob/main/skills/imba-agent/SKILL.md) | 单项 Skill + MCP | AI Agent 预付消费虚拟 Visa/Mastercard 卡、150+ 国家 eSIM、20,000+ 礼品卡与 KYT 地址筛查（MIT，零加密提现端点） | IMBA Wallet 官方 |
 
 ## 🚀 如何安装 Skill？
 
